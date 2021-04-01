@@ -13,4 +13,4 @@ ModItem.LoadSound(string path); //Used for loading sound (AudioClip)
 // Note that arguments with '=' sign can be omitted.
 ```
 # Data
-See 
+See [SpawnableData](https://github.com/GeoPlayerRu/PixPhys-Unofficial-Wiki/wiki/SpawnableData-Class)
