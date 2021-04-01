@@ -1,7 +1,7 @@
 Spawnable class doesn't have any special functions, but has many variables.  
 
 ## Game Objects  
-`Prefab` is horsedick dildo that I can't understand, but this is gameObject and it contains original item prefab.  
+`Prefab` - see more in unity documentation.
 ## Strings
 `Name` contains name of your custom object.  
 `Description` contains description of your custom object.  
