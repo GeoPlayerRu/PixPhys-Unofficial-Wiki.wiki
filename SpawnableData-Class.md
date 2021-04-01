@@ -1,1 +1,15 @@
-Test
+Spawnable class doesn't have any special functions, but has many variables.  
+
+## Game Objects  
+`Prefab` is horsedick dildo that I can't understand, but this is gameObject and it contains original item prefab.  
+## Strings
+`Name` contains name of your custom object.  
+`Description` contains description of your custom object.  
+`CategoryName` contains category of your custom object.
+## Floats
+`ThumbnailRenderScale = 5f` I don't know what is this doing.
+## Vectors
+'ThubnailRenderOffset' same thing as `ThumbnailRenderScale`
+## Sprites
+## Actions
+## Bools
