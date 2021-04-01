@@ -7,6 +7,6 @@ Utility has functions that used for utility things.
 `GetMainObject(Transform target)` is used for getting root object, I think.  
 `SetLayer(this GameObject obj, int layer)` is used for setting object on different layer.  
 `AddConnection(GameObject obj, string ConnectionName, Vector3 localPos, ConnectionType type, ConnectionDataType dataType, int MaxConnections = 128, float MaxDistance = 15f)`  
-is very useful when you create mechanic parts.
-`GetFirstValidContact(ContactPoint2D[] buffer, int count)`
-`CalculateBreakForce(AnchoredJoint2D joint, float Strength, float referenceMass = 5f, float massInfluence = 1f)` is used for tools.
+is very useful when you create mechanic parts.  
+`GetFirstValidContact(ContactPoint2D[] buffer, int count)`  
+`CalculateBreakForce(AnchoredJoint2D joint, float Strength, float referenceMass = 5f, float massInfluence = 1f)` is used for tools.  
