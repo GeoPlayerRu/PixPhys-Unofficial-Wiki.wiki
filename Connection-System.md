@@ -28,7 +28,7 @@ I think this is for connection between connections (by the way, this returns boo
 ```C#
 GetConnection(ConnectionPoint point)
 ```
-Idk
+Returns ConnectionData
 ```C#
 Constains(CollisionPoint point)
 ```
