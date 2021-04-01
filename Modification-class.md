@@ -7,9 +7,9 @@ Modification ModItem = new Modfication("Something","Brick");
 ```  
 Modification class has some functions related to loading resources from the outside.  
 ```C#
-ModItem.LoadSprite(string Path, int PixelsPerUnit = 10, FilterMode filterMode = FilterMode.Point); // Used for loading sprite  
-ModItem.LoadTexture(string Path, FilterMode filterMode = FilterMode.Point); // Used for loading texture  
-ModItem.LoadSound(string path) //Used for loading sound (AudioClip)  
+ModItem.LoadSprite(string Path, int PixelsPerUnit = 10, FilterMode filterMode = FilterMode.Point); // Used for loading sprite
+ModItem.LoadTexture(string Path, FilterMode filterMode = FilterMode.Point); // Used for loading texture
+ModItem.LoadSound(string path); //Used for loading sound (AudioClip)
 // Note that arguments with '=' sign can be omitted.
 ```
 # Data
