@@ -15,6 +15,13 @@ ModItem.LoadSound(string path); //Used for loading sound (AudioClip)
 // Note that arguments with '=' sign can be omitted.
 ```
 ## Instantiating  
-Something
+Actually, this is not really instantiating, for real instantiating you still need this:
+```C#
+Instantiate(someObject)  
+```  
+but, you can create object inside your code by using this:  
+```C#
+physObject = ModItem.CreatePhysicalObject(string name, Sprite sprite); // And this will return gameObject, which you can use in your purposes
+```
 # Data
 See [SpawnableData](https://github.com/GeoPlayerRu/PixPhys-Unofficial-Wiki/wiki/SpawnableData-Class)
