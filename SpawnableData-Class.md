@@ -11,5 +11,8 @@ Spawnable class doesn't have any special functions, but has many variables.
 ## Vectors
 'ThubnailRenderOffset' same thing as `ThumbnailRenderScale`
 ## Sprites
+'Thumbnail' is used for in-game icon
 ## Actions
+'SpawnAction' is main function analog of your gameobject.
 ## Bools
+'Deactivated' is bool that constains answer on "is deactivated?" question. 
