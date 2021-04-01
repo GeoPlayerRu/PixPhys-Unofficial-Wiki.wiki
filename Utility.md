@@ -1,0 +1,12 @@
+Utility has functions that used for utility things.  
+`GetAllChildrens(Transform trans)` is used for getting all children of object. Returns list of objects.  
+`FixColliders(this GameObject obj)` is used for fixing collisions of object. (Automaticly creates new collider for object)  
+`GetTopObject` is used for getting object on top of specific position. Has two overloads:  
+`GetTopObject(Vector2 pos, LayerMask layer)`  
+`GetTopObject(Vector2 pos)`  
+`GetMainObject(Transform target)` is used for getting root object, I think.  
+`SetLayer(this GameObject obj, int layer)` is used for setting object on different layer.  
+`AddConnection(GameObject obj, string ConnectionName, Vector3 localPos, ConnectionType type, ConnectionDataType dataType, int MaxConnections = 128, float MaxDistance = 15f)`  
+is very useful when you create mechanic parts.
+`GetFirstValidContact(ContactPoint2D[] buffer, int count)`
+`CalculateBreakForce(AnchoredJoint2D joint, float Strength, float referenceMass = 5f, float massInfluence = 1f)` is used for tools.
