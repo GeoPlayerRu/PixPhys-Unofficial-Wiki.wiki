@@ -13,4 +13,4 @@ ConnectionType is enum that contains types of connections.
 - Output  
 
 # Connection Point
-See 
+See [Connection Point](https://github.com/GeoPlayerRu/PixPhys-Unofficial-Wiki/wiki/Connection-Point)
